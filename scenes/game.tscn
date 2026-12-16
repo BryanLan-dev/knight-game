@@ -223,6 +223,8 @@ position = Vector2(12, 23)
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=461516987]
 position = Vector2(1, -5)
 zoom = Vector2(4, 4)
+limit_bottom = 120
+limit_smoothed = true
 position_smoothing_enabled = true
 
 [node name="Platform" parent="." unique_id=1078096086 instance=ExtResource("3_lnu2h")]
