@@ -181,5 +181,6 @@ tile_set = SubResource("TileSet_2jm4c")
 position = Vector2(12, 23)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=461516987]
-position = Vector2(3, -2)
+position = Vector2(1, -5)
 zoom = Vector2(4, 4)
+position_smoothing_enabled = true
