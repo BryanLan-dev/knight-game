@@ -1,6 +1,6 @@
 # Knight Game
 
-
+https://github.com/user-attachments/assets/6bafedf5-2a4c-4bb8-8bb1-9cba66e1723c
 
 A small 2D platform game built with Godot 4. Explore a tiled level, collect coins, and avoid slime enemies and hazards.
 
